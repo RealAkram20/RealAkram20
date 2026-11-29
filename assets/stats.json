@@ -1,55 +1,11 @@
 {
-  "updated": "2026-11-28T18:47:54.632Z",
+  "updated": "2026-11-29T00:24:13.641Z",
   "scope": "public",
-  "repoCount": 8,
+  "repoCount": 1,
   "languages": [
     {
-      "name": "PHP",
-      "pct": 37.39911372831609
-    },
-    {
-      "name": "Blade",
-      "pct": 23.46694297687005
-    },
-    {
       "name": "JavaScript",
-      "pct": 21.68858608189714
-    },
-    {
-      "name": "CSS",
-      "pct": 11.954756145567966
-    },
-    {
-      "name": "HTML",
-      "pct": 3.1198891723586373
-    },
-    {
-      "name": "PLpgSQL",
-      "pct": 1.213740573204246
-    },
-    {
-      "name": "TypeScript",
-      "pct": 0.892148746875163
-    },
-    {
-      "name": "Shell",
-      "pct": 0.11341143120513941
-    },
-    {
-      "name": "PowerShell",
-      "pct": 0.10101665247258892
-    },
-    {
-      "name": "Java",
-      "pct": 0.04324141730403238
-    },
-    {
-      "name": "Dockerfile",
-      "pct": 0.00567057156025697
-    },
-    {
-      "name": "Batchfile",
-      "pct": 0.001482502368694633
+      "pct": 100
     }
   ],
   "months": [
@@ -91,7 +47,7 @@
     },
     {
       "label": "S",
-      "count": 1166
+      "count": 1202
     },
     {
       "label": "O",
@@ -99,8 +55,8 @@
     },
     {
       "label": "N",
-      "count": 196
+      "count": 202
     }
   ],
-  "commits12m": 3371
+  "commits12m": 3422
 }
